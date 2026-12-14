@@ -12,6 +12,7 @@ Contributions welcome: open a pull request that adds one line in the form
 ## Editors
 - [vscode](https://github.com/varn-lang/vscode) - VS Code extension.
 - [varn-grammar](https://github.com/varn-lang/varn-grammar) - TextMate grammar for other editors.
+- [tree-sitter-varn](https://github.com/varn-lang/tree-sitter-varn) - Tree-sitter grammar with highlight, fold, indent and locals queries.
 
 ## Packages
 - [varn-demo-pkg](https://github.com/varn-lang/varn-demo-pkg) - Example package and template.
